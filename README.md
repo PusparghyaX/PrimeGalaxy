@@ -4,10 +4,18 @@ Interactive 3D visualization of prime numbers.
 
 PrimeGalaxy turns the sequence of primes into living geometry — sieve waves, spirals, radial patterns, and cosmic “prime galaxies” — rendered in real time with Three.js.
 
-<video src="https://github.com/PusparghyaX/PrimeGalaxy/raw/main/media/intro.mp4" controls width="100%" style="max-width:900px;border-radius:12px;">
-</video>
+https://github.com/PusparghyaX/PrimeGalaxy/releases/download/v1.0.0/intro.mp4
 
-[Watch intro video](https://github.com/PusparghyaX/PrimeGalaxy/raw/main/media/intro.mp4)
+<video 
+  src="https://github.com/PusparghyaX/PrimeGalaxy/releases/download/v1.0.0/intro.mp4" 
+  controls 
+  autoplay 
+  muted 
+  loop 
+  playsinline
+  width="100%"
+  style="max-width: 900px; border-radius: 12px; margin: 1rem 0;">
+</video>
 
 ## Features
 
